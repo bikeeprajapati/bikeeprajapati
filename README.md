@@ -10,7 +10,7 @@
 </div>
 
 <!-- 🟢 Open to work -->
-<a href="mailto:YOUR_EMAIL@example.com?subject=Role%20for%20Bikee%20Prajapati">
+<a href="mailto:workwithbikee@gmail.com?subject=Role%20for%20Bikee%20Prajapati">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bikeeprajapati/bikeeprajapati/main/assets/open-to-work-dark.svg">
   <img alt="Open to work: AI/ML and Agentic Systems Engineer. RAG &amp; LangGraph Agents, Python &amp; FastAPI, FAISS &amp; PostGIS, MERN &amp; Next.js." src="https://raw.githubusercontent.com/bikeeprajapati/bikeeprajapati/main/assets/open-to-work-light.svg" width="100%">
@@ -22,9 +22,9 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=3FB950&center=true&vCenter=true&width=820&lines=%F0%9F%A4%96%20Stateful%20Agentic%20AI%20Workflows%20with%20LangGraph%20%26%20HITL;%F0%9F%94%8D%20RAG%20Pipelines%20Built%20from%20Scratch%20(FAISS%20%2B%20HuggingFace);%F0%9F%93%8D%20Geospatial%20AI%20Matching%20with%20PostGIS%20%26%20WebSockets;%E2%9A%A1%20120%2B%20FPS%20CPU%20Computer%20Vision%20with%20ONNX%20Runtime;%F0%9F%9A%80%20Production%20Full-Stack%20Systems%20(FastAPI%2C%20MERN%2C%20Next.js)" alt="Stateful Agentic AI with LangGraph & HITL; RAG Pipelines Built from Scratch; Geospatial AI Matching with PostGIS; 120+ FPS CPU Computer Vision; Production Full-Stack Systems"/>
 </div>
 
-<!-- 🔗 Links (TODO: replace placeholders with your personal URLs) -->
+<!-- 🔗 Links -->
 <p align="center">
-<a href="mailto:YOUR_EMAIL@example.com?subject=Role%20for%20Bikee%20Prajapati"><img src="https://img.shields.io/badge/Hire%20me-3FB950?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Email Placeholder"/></a>
+<a href="mailto:workwithbikee@gmail.com?subject=Role%20for%20Bikee%20Prajapati"><img src="https://img.shields.io/badge/Hire%20me-3FB950?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Hire me"/></a>
 <a href="https://linkedin.com/in/YOUR_LINKEDIN_HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Placeholder"/></a>
 <a href="https://YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Placeholder"/></a>
 <a href="https://github.com/bikeeprajapati?tab=repositories"><img src="https://img.shields.io/badge/Public%20Repos-19-8957E5?style=for-the-badge&logo=github&logoColor=white" alt="19 Public Repositories"/></a>
@@ -56,7 +56,7 @@
 <p align="center">
 <b>Looking for:</b> AI/ML Engineer · Agentic AI Engineer · Backend / Full-Stack Engineer<br>
 <b>Based in:</b> Kathmandu, Nepal · remote-first, comfortable overlapping with global teams<br>
-<a href="mailto:YOUR_EMAIL@example.com?subject=Role%20for%20Bikee%20Prajapati"><b>📫 YOUR_EMAIL@example.com</b></a> · <a href="https://linkedin.com/in/YOUR_LINKEDIN_HANDLE"><b>LinkedIn</b></a> · <a href="https://YOUR_PORTFOLIO_URL"><b>Portfolio</b></a>
+<a href="mailto:workwithbikee@gmail.com?subject=Role%20for%20Bikee%20Prajapati"><b>📫 workwithbikee@gmail.com</b></a> · resume on request
 </p>
 
 <picture>
@@ -94,13 +94,13 @@
 
 <h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="30" alt=""/> About me</h2>
 
-I build **production AI/ML systems**, **stateful agentic workflows**, and **full-stack applications** — from custom RAG pipelines without training wheels to 120+ FPS CPU vision APIs.
+I like understanding systems **from first principles** — writing retrieval loops by hand before reaching for frameworks, and shipping them inside clean APIs.
 
-- 🔍 **RAG &amp; Agents:** Built PDF RAG from scratch ([`RAG_ChatBot`](https://github.com/bikeeprajapati/RAG_ChatBot)) and stateful **LangGraph** cyclic agents with checkpoint persistence &amp; **HITL** approval gates
-- 📍 **Geo + Semantic Search:** Combined **PostgreSQL + PostGIS** spatial queries with **FAISS** vector search and weighted ranking in [`sewabot`](https://github.com/bikeeprajapati/sewabot)
-- ⚡ **Edge &amp; Real-Time ML:** Optimized ONNX Runtime + MediaPipe inference to **120+ FPS on CPU** over FastAPI WebSockets
-- 🛠️ **Full-Stack &amp; Infra:** Shipped multi-vendor MERN + Redis + Socket.IO apps, Dockerized FastAPI services, and Next.js/TypeScript frontends
-- 🎓 **Background:** B.Sc. in Information Management (Tribhuvan University) · Dev Weekends mentorship
+- 🎓 **Education:** B.Sc. in Information Management, Tribhuvan University
+- 💼 **Experience:** Software Engineer Intern at Alpha International Technology (custom Drupal 7 modules in PHP)
+- 🌱 **Mentorship:** Expanding systems-design &amp; full-stack depth through **Dev Weekends**
+- 🔭 **Exploring now:** Stateful **LangGraph** cyclic agents, checkpoint persistence, and **HITL** approval flows
+- 🎯 **Principle:** Understand the math and retrieval pipeline first, then containerize and ship
 
 </td>
 <td width="45%" align="center">
@@ -139,17 +139,14 @@ I build **production AI/ML systems**, **stateful agentic workflows**, and **full
 <img src="https://img.shields.io/badge/Langfuse-000000?style=for-the-badge" alt="Langfuse"/>
 
 <p><b>🗄️ Data &amp; Geospatial</b></p>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
 <img src="https://img.shields.io/badge/PostGIS-2B5B84?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostGIS"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
-<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
 <img src="https://img.shields.io/badge/ClickHouse-FFCC01?style=for-the-badge&logo=clickhouse&logoColor=black" alt="ClickHouse"/>
 <img src="https://img.shields.io/badge/MinIO-C72E49?style=for-the-badge&logo=minio&logoColor=white" alt="MinIO"/>
 
-<p><b>⚙️ Backend, Full-Stack &amp; Infra</b></p>
+<p><b>⚙️ Languages, Frameworks &amp; Infra</b></p>
 <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,fastapi,django,ts,nextjs,react,nodejs,express&perline=8" alt="Languages and Frameworks"/></a>
 <br><br>
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=docker,linux,postgres,mongodb,redis,git,githubactions,vercel&perline=8" alt="Infrastructure and Databases"/></a>
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,docker,linux,git,githubactions,vercel&perline=8" alt="Databases and Infrastructure"/></a>
 </div>
 
 <picture>
@@ -210,5 +207,5 @@ _Updates automatically every day from my public repos._
 <!-- 🌊 Footer -->
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3fb950,45:0e4429,100:0d1117&height=110&section=footer" width="100%"/>
-<p><b>Building RAG pipelines, LangGraph agents, or full-stack ML products? <a href="mailto:YOUR_EMAIL@example.com?subject=Role%20for%20Bikee%20Prajapati">Let's talk.</a></b></p>
+<p><b>Building RAG pipelines, LangGraph agents, or full-stack ML products? <a href="mailto:workwithbikee@gmail.com?subject=Role%20for%20Bikee%20Prajapati">Let's talk.</a></b></p>
 </div>
