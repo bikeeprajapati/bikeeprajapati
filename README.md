@@ -26,6 +26,7 @@
 <p align="center">
 <a href="mailto:workwithbikee@gmail.com?subject=Role%20for%20Bikee%20Prajapati"><img src="https://img.shields.io/badge/Hire%20me-3FB950?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Hire me"/></a>
 <a href="https://www.linkedin.com/in/bikee-prajapati9898/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://bikeeprajapati.com.np"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 <a href="https://github.com/bikeeprajapati?tab=repositories"><img src="https://img.shields.io/badge/Public%20Repos-19-8957E5?style=for-the-badge&logo=github&logoColor=white" alt="19 Public Repositories"/></a>
 <a href="https://visitcount.itsvg.in/api?id=bikeeprajapati&icon=0&color=0"><img src="https://visitcount.itsvg.in/api?id=bikeeprajapati&icon=0&color=0" alt="Profile Views"/></a>
 </p>
