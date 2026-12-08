@@ -19,7 +19,7 @@
 
 <!-- ⌨️ Typing text -->
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=3FB950&center=true&vCenter=true&width=820&lines=%F0%9F%A4%96%20Stateful%20Agentic%20AI%20Workflows%20with%20LangGraph%20%26%20HITL;%F0%9F%94%8D%20RAG%20Pipelines%20Built%20from%20Scratch%20(FAISS%20%2B%20HuggingFace);%F0%9F%93%8D%20Geospatial%20AI%20Matching%20with%20PostGIS%20%26%20WebSockets;%E2%9A%A1%20120%2B%20FPS%20CPU%20Computer%20Vision%20with%20ONNX%20Runtime;%F0%9F%9A%80%20Production%20Full-Stack%20Systems%20(FastAPI%2C%20MERN%2C%20Next.js)" alt="Stateful Agentic AI with LangGraph & HITL; RAG Pipelines Built from Scratch; Geospatial AI Matching with PostGIS; 120+ FPS CPU Computer Vision; Production Full-Stack Systems"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=3FB950&center=true&vCenter=true&width=820&lines=%F0%9F%A4%96%20Stateful%20Agentic%20AI%20Workflows%20with%20LangGraph%20%26%20HITL;%F0%9F%94%8D%20RAG%20Pipelines%20Built%20from%20Scratch%20(FAISS%20%2B%20HuggingFace);%E2%9A%A1%20Production%20ML%20%26%20NLP%20Inference%20APIs%20with%20FastAPI;%F0%9F%9A%80%20Full-Stack%20Platforms%20(MERN%2C%20Next.js%2C%20Redis%2C%20Docker)" alt="Stateful Agentic AI with LangGraph & HITL; RAG Pipelines Built from Scratch; Production ML & NLP Inference APIs; Full-Stack Platforms"/>
 </div>
 
 <!-- 🔗 Links -->
@@ -42,8 +42,8 @@
 </td>
 <td width="33%" valign="top" align="center">
 <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="56" alt=""/>
-<h3>I ship real-time ML<br>&amp; geo-matching APIs</h3>
-<p align="left">Engineered <a href="https://github.com/bikeeprajapati/sewabot"><b>SewaBot</b></a> (PostGIS + FAISS + WebSockets) for live worker matching and <a href="https://github.com/bikeeprajapati/emotion-detection"><b>120+ FPS CPU</b></a> facial emotion inference with ONNX Runtime.</p>
+<h3>I ship production ML<br>&amp; NLP inference APIs</h3>
+<p align="left">Engineered real-time <a href="https://github.com/bikeeprajapati/fraud-detection-ml-api"><b>Fraud Detection</b></a> and <a href="https://github.com/bikeeprajapati/smart-resume-parser"><b>SmartResume AI</b></a> semantic matching services with <b>FastAPI</b>, <b>Scikit-learn</b>, and <b>Docker</b>.</p>
 </td>
 <td width="33%" valign="top" align="center">
 <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="56" alt=""/>
@@ -69,17 +69,15 @@
 | Project | Stack | What it does |
 |:--|:--|:--|
 | [**DocMind — PDF RAG Chatbot**](https://github.com/bikeeprajapati/RAG_ChatBot) | `Python` · `FastAPI` · `FAISS` · `Hugging Face` · `Docker` | Retrieval-augmented PDF Q&amp;A system built **from scratch** with zero framework dependency; deployed live on Hugging Face Spaces |
-| [**SewaBot — AI Worker Matching**](https://github.com/bikeeprajapati/sewabot) | `LangChain` · `FAISS` · `PostgreSQL + PostGIS` · `FastAPI` · `WebSockets` | Uber-style skilled worker platform: semantic problem classification, geospatial PostGIS + weighted ranking, real-time job dispatch &amp; eSewa payments |
-| [**Real-Time Emotion Detection**](https://github.com/bikeeprajapati/emotion-detection) | `Python` · `ONNX Runtime` · `OpenCV` · `MediaPipe` · `FastAPI` | Live webcam 8-emotion inference running at **120+ FPS on CPU** (no GPU required) with WebSocket streaming and Docker support |
 | [**ShopO — Multi-Vendor Marketplace**](https://github.com/bikeeprajapati/multivendor-mern) | `MongoDB` · `Express` · `React` · `Node.js` · `Socket.IO` · `Redis` · `Stripe` | Production 3-role marketplace (buyer, seller, admin) with real-time chat, order lifecycle, refunds, and Stripe/PayPal checkout |
 | [**AI README Generator**](https://github.com/bikeeprajapati/readme-generator) | `Python` · `LangChain` · `FastAPI` · `Hugging Face` | Automated GitHub repository analyzer that synthesizes structured documentation via an LLM pipeline |
+| [**SmartResume AI**](https://github.com/bikeeprajapati/smart-resume-parser) | `Python` · `NLP` · `FastAPI` · `Streamlit` · `Docker` | Semantic resume-to-job-description matching and structured NER extraction |
+| [**Credit Card Fraud Detection API**](https://github.com/bikeeprajapati/fraud-detection-ml-api) | `Python` · `Scikit-learn` · `FastAPI` · `Streamlit` · `Docker` | Real-time single &amp; batch CSV transaction classification service with confidence scoring |
 
-<h3 align="center">More ML &amp; full-stack repositories</h3>
+<h3 align="center">More ML &amp; AI repositories</h3>
 
 | Repo | Focus | Stack |
 |:--|:--|:--|
-| [**smart-resume-parser**](https://github.com/bikeeprajapati/smart-resume-parser) | Semantic resume-to-JD matching &amp; NER extraction | `Python` · `NLP` · `FastAPI` · `Streamlit` · `Docker` |
-| [**fraud-detection-ml-api**](https://github.com/bikeeprajapati/fraud-detection-ml-api) | Single &amp; batch CSV credit card fraud classification API | `Python` · `Scikit-learn` · `FastAPI` · `Streamlit` |
 | [**youtube-rag-chat**](https://github.com/bikeeprajapati/youtube-rag-chat) | Conversational RAG Q&amp;A over YouTube video transcripts | `Python` · `LangChain` · `Vector Search` |
 | [**Insurance_Premium_Predictor**](https://github.com/bikeeprajapati/Insurance_Premium_Predictor) &amp; [**house-price-ml-api**](https://github.com/bikeeprajapati/house-price-ml-api) | End-to-end regression modeling served via REST APIs | `Python` · `Scikit-learn` · `FastAPI` |
 
@@ -134,7 +132,6 @@ I like understanding systems **from first principles** — writing retrieval loo
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
 <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
 <img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge" alt="FAISS"/>
-<img src="https://img.shields.io/badge/ONNX%20Runtime-005CED?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX Runtime"/>
 <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
 <img src="https://img.shields.io/badge/Langfuse-000000?style=for-the-badge" alt="Langfuse"/>
 
@@ -172,7 +169,7 @@ _Updates automatically every day from my public repos._
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bikeeprajapati/bikeeprajapati/main/assets/neofetch-dark.svg">
-  <img alt="bikee@ai-systems: AI/ML &amp; Full-Stack Engineer; DocMind RAG; SewaBot PostGIS; Emotion Detection 120+ FPS; LangGraph HITL." src="https://raw.githubusercontent.com/bikeeprajapati/bikeeprajapati/main/assets/neofetch-light.svg" width="100%">
+  <img alt="bikee@ai-systems: AI/ML &amp; Full-Stack Engineer; DocMind RAG; SmartResume &amp; Fraud Detection APIs; LangGraph HITL." src="https://raw.githubusercontent.com/bikeeprajapati/bikeeprajapati/main/assets/neofetch-light.svg" width="100%">
 </picture>
 
 </td>

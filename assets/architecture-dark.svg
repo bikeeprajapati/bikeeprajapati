@@ -33,7 +33,7 @@
 <text class="m" x="324" y="151" text-anchor="middle" font-size="11.5" fill="#79c0ff">Hybrid Vector + BM25</text>
 <rect x="248" y="172" width="152" height="34" rx="7" fill="#0d1117" stroke="#30363d"/>
 <text class="m" x="324" y="193" text-anchor="middle" font-size="11.5" fill="#c9d1d9">Geo-Spatial Scoring</text>
-<text class="m" x="248" y="236" font-size="10.5" fill="#8b949e">DocMind &amp; SewaBot</text>
+<text class="m" x="248" y="236" font-size="10.5" fill="#8b949e">DocMind &amp; RAG Pipelines</text>
 
 <line class="flow" x1="416" y1="160" x2="444" y2="160" stroke="#58a6ff" stroke-width="2"/>
 
@@ -54,7 +54,7 @@
 <text class="m" x="672" y="88" font-size="11" font-weight="700" fill="#f2cc60">04 · SERVING</text>
 <text class="f" x="672" y="112" font-size="15" font-weight="700" fill="#e6edf3">Production Apps</text>
 <rect x="672" y="130" width="124" height="34" rx="7" fill="#0d1117" stroke="#30363d"/>
-<text class="m" x="734" y="151" text-anchor="middle" font-size="11.5" fill="#f2cc60">ONNX 120+ FPS</text>
+<text class="m" x="734" y="151" text-anchor="middle" font-size="11.5" fill="#f2cc60">FastAPI ML APIs</text>
 <rect x="672" y="172" width="124" height="34" rx="7" fill="#0d1117" stroke="#30363d"/>
 <text class="m" x="734" y="193" text-anchor="middle" font-size="11.5" fill="#c9d1d9">MERN · Next.js</text>
 <text class="m" x="672" y="236" font-size="10.5" fill="#8b949e">Docker · HF Spaces</text>
@@ -64,6 +64,6 @@
 
 <rect x="28" y="316" width="784" height="40" rx="10" fill="#161b22" stroke="#30363d"/>
 <text class="m" x="420" y="341" text-anchor="middle" font-size="12" fill="#8b949e">
-  <tspan fill="#3fb950">STACK:</tspan> Python · FastAPI · LangGraph · LangChain · FAISS · PostgreSQL/PostGIS · MongoDB · Redis · ONNX · Docker
+  <tspan fill="#3fb950">STACK:</tspan> Python · FastAPI · LangGraph · LangChain · FAISS · PostgreSQL/PostGIS · MongoDB · Redis · Scikit-learn · Docker
 </text>
 </svg>
